@@ -89,7 +89,7 @@ const PORTFOLIO_DATA = {
     {
       institution: "Thomas Adewumi University, Oko-Irese, Kwara State",
       program: "B.Sc. Software Engineering",
-      period: "Session 2025/2026",
+      period: "2024/2027",
       status: "In Progress",
       highlights: [
         "Core computing foundations: C, C++, Java, OOP, Data Structures & Algorithms, Operating Systems.",
@@ -114,8 +114,9 @@ const PORTFOLIO_DATA = {
       issuer: "AltSchool Africa",
       status: "Completed • Verified Graduate",
       badgeType: "verified",
-      date: "2025",
-      verifyUrl: "#", // Update with official certificate link once issued
+      date: "November 2026",
+      certificateId: "REF-XxVJLRNv25lbnWgTNF",
+      verifyUrl: "https://drive.google.com/file/d/1ly_2ULmr545W2au9uTWmvMcXsgtIUJ0S/view?usp=sharing",
       description: "Comprehensive 1-year backend engineering diploma covering Node.js, Express, NestJS, Database Management, and Distributed Architecture."
     },
     {
@@ -128,24 +129,6 @@ const PORTFOLIO_DATA = {
       verifyUrl: "https://www.hackerrank.com/certificates/e6eaf8d24f9c",
       iframeUrl: "https://www.hackerrank.com/certificates/iframe/e6eaf8d24f9c",
       description: "Official timed coding assessment verified by HackerRank. Confirms algorithmic logic, data processing, and technical problem-solving capabilities."
-    },
-    {
-      title: "Postman API Fundamentals Student Expert",
-      issuer: "Postman Academy",
-      status: "Active Pathway",
-      badgeType: "recommended",
-      date: "Active Pursuit",
-      verifyUrl: "https://academy.postman.com/",
-      description: "Industry-standard API creation, automated testing, mocking, and API documentation certification."
-    },
-    {
-      title: "Back End Development and APIs",
-      issuer: "freeCodeCamp",
-      status: "Active Pathway",
-      badgeType: "recommended",
-      date: "Active Pursuit",
-      verifyUrl: "https://www.freecodecamp.org/learn/back-end-development-and-apis/",
-      description: "300 hours of hands-on Node.js, Express, MongoDB, Mongoose, and microservices projects."
     }
   ],
 
